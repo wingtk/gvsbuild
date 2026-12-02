@@ -26,10 +26,10 @@ class OpenSSL(Tarball, Project):
         Project.__init__(
             self,
             "openssl",
-            version="3.6.5",
+            version="3.5.10",  # Stay on the 3.5 LTS series
             repository="https://github.com/openssl/openssl",
             archive_url="https://github.com/openssl/openssl/releases/download/openssl-{version}/openssl-{version}.tar.gz",
-            hash="a2157c2830efdec3788939b00c9b0638306d3f0bbb76dc4832ee503bb397df98",
+            hash="809c73022dfbda5dc7c6c6908cb838d59cbbace61c02f4e6b5cbf0b3c456ca03",
             dependencies=[
                 "perl",
                 "nasm",
