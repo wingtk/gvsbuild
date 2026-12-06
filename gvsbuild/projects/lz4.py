@@ -24,11 +24,11 @@ class Lz4(Tarball, Meson):
         Meson.__init__(
             self,
             "lz4",
-            version="1.10.0",
+            version="1.11.1",
             repository="https://github.com/lz4/lz4",
             archive_url="https://github.com/lz4/lz4/archive/v{version}.tar.gz",
             archive_filename="lz4-{version}.tar.gz",
-            hash="537512904744b35e232912055ccf8ec66d768639ff3abe5788d90d792ec5f48b",
+            hash="683fed08a844ad012196381e40badf80c0bbe4962959761416d41c9e67d77ec7",
             dependencies=[
                 "meson",
                 "ninja",
