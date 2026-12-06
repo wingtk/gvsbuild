@@ -37,10 +37,10 @@ class Fribidi(Tarball, Meson):
         Project.__init__(
             self,
             "fribidi",
-            version="1.0.17",
+            version="1.0.18",
             repository="https://github.com/fribidi/fribidi",
             archive_url="https://github.com/fribidi/fribidi/releases/download/v{version}/fribidi-{version}.tar.xz",
-            hash="6949dcde27d41cebad1fd741fcafc36d55a1020d2d872d4a6eb3914caabbada2",
+            hash="1de5e8073d035388b71d0b2d452b1da1f8caeea8a7702997b401fe1b6250727f",
             dependencies=["ninja", "meson"],
         )
 
