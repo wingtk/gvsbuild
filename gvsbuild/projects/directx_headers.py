@@ -40,10 +40,10 @@ class DirectXHeaders(Tarball, Meson):
             self,
             "directx-headers",
             repository="https://github.com/microsoft/DirectX-Headers",
-            version="1.620.2",
+            version="1.621.0",
             archive_url="https://github.com/microsoft/DirectX-Headers/archive/refs/tags/v{version}.tar.gz",
             archive_filename="directx-headers-v{version}.tar.gz",
-            hash="2b916ef1be5db35313f56d60499274fed39db37b54a1f0befa8aa49041c14855",
+            hash="fbf062d3ab260a94661bbeb1309701061bb1c0e6017f7708f91a1b9a0812980b",
             dependencies=["meson", "ninja"],
             patches=[],
         )
