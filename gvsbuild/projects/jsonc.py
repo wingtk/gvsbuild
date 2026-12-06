@@ -24,10 +24,10 @@ class Jsonc(Tarball, CmakeProject):
         Project.__init__(
             self,
             "json-c",
-            version="0.18.20240915",
+            version="0.19.20260627",
             repository="https://github.com/json-c/json-c",
             archive_url="https://github.com/json-c/json-c/archive/json-c-{major}.{minor}-{micro}.tar.gz",
-            hash="3112c1f25d39eca661fe3fc663431e130cc6e2f900c081738317fba49d29e298",
+            hash="f17a6d7d265cf840dfd8f0f46a606d98c6b5b26dc7cfe27275d1546a213086c8",
         )
 
     def build(self):
