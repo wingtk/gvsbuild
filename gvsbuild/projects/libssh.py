@@ -24,10 +24,10 @@ class Libssh(Tarball, CmakeProject):
         Project.__init__(
             self,
             "libssh",
-            version="0.12.0",
+            version="0.12.2",
             repository="https://git.libssh.org/projects/libssh.git",
             archive_url="https://www.libssh.org/files/{major}.{minor}/libssh-{version}.tar.xz",
-            hash="1a6af424d8327e5eedef4e5fe7f5b924226dd617ac9f3de80f217d82a36a7121",
+            hash="49560f677d96e3706a904ac2de1116e25f3680937d51e5c92198fcba4a1c1e9f",
             dependencies=["zlib", "openssl", "cmake", "ninja"],
         )
 
