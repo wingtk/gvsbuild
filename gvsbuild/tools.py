@@ -222,10 +222,10 @@ class ToolGo(Tool):
         Tool.__init__(
             self,
             "go",
-            version="1.27.3",
+            version="1.27.4",
             repository="https://github.com/golang/go",
             archive_url="https://go.dev/dl/go{version}.windows-amd64.zip",
-            hash="f26081f438319757f8a1b46d7d0b2c5ec7583d4038e485e0aa725cfde7885fff",
+            hash="178ab98950ac69ab25069307dc6ade79f3816e414cce95b4da166a115cde1e7e",
             dir_part="go-{version}",
         )
 
