@@ -51,6 +51,12 @@ dev = [
     "pytest-cov>=7.1.0",
 ]
 
+[tool.uv]
+# Needed until we drop support for Python 3.11
+constraint-dependencies = [
+    "soupsieve>=4.0",
+]
+
 [[tool.mypy.overrides]]
 module = "lastversion"
 ignore_missing_imports = true
