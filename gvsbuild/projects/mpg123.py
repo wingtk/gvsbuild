@@ -24,10 +24,10 @@ class Mpg123(Tarball, CmakeProject):
         Project.__init__(
             self,
             "mpg123",
-            version="1.34.0",
+            version="1.34.1",
             repository="https://www.mpg123.de",
             archive_url="https://www.mpg123.de/download/mpg123-{version}.tar.bz2",
-            hash="1973178986722c26d960ff706607fa409f657c06fba33b085cdf86e76a495e57",
+            hash="e96ff1978a60511fa2e23c06bcd056d81f57e2a11de7d3dcbbaca71975fcb0ad",
             dependencies=["cmake", "ninja"],
         )
 
