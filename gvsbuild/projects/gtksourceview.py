@@ -54,7 +54,7 @@ class GtkSourceView5(Tarball, Meson):
             lastversion_even=True,
             repository="https://gitlab.gnome.org/GNOME/gtksourceview",
             archive_url="https://download.gnome.org/sources/gtksourceview/{major}.{minor}/gtksourceview-{version}.tar.xz",
-            hash="e38bcd23f52b86eadf0fe4d8bde698e3a8ca102322b8b4cf1a51ac294a448c1b",
+            hash="3ebce33c781e65590a450ecd3ffade480d8e3135b52ee996f1620d6c7dffbbff",
             dependencies=["meson", "ninja", "gtk4", "pkgconf", "libxml2"],
             patches=[],
         )
