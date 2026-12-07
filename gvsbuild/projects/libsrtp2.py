@@ -25,10 +25,10 @@ class LibSRTP(Tarball, Meson):
             self,
             "libsrtp2",
             repository="https://github.com/cisco/libsrtp",
-            version="2.8.1",
+            version="2.8.3",
             archive_url="https://github.com/cisco/libsrtp/archive/refs/tags/v{version}.tar.gz",
             archive_filename="libsrtp2-v{version}.tar.gz",
-            hash="ef5569220749529d778013aae1178391d972570a2b4f7288dda22effa875b07c",
+            hash="dd658603493bfca0c66acee174c9655083a267f56f69d92a9d931300eb21b059",
             dependencies=["meson", "ninja"],
         )
 
