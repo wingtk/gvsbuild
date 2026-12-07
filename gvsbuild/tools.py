@@ -25,13 +25,15 @@ from .utils.base_tool import Tool, tool_add
 @tool_add
 class ToolCargo(Tool):
     def __init__(self):
+        rustup_version = "1.29.3"
         Tool.__init__(
             self,
             "cargo",
             version="1.100.1",
             repository="https://github.com/rust-lang/rust",
-            archive_url="https://win.rustup.rs/x86_64",
-            archive_filename="rustup-init.exe",
+            archive_url=f"https://static.rust-lang.org/rustup/archive/{rustup_version}/x86_64-pc-windows-msvc/rustup-init.exe",
+            archive_filename=f"rustup-init-{rustup_version}.exe",
+            hash="38027d51d69a5d05493627a0634dbea52d6cd793c8f072d2373d3f4163eec7db",
             exe_name="cargo.exe",
         )
 
