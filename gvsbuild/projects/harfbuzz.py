@@ -24,10 +24,10 @@ class Harfbuzz(Tarball, Meson):
         Project.__init__(
             self,
             "harfbuzz",
-            version="15.0.0",
+            version="15.2.0",
             repository="https://github.com/harfbuzz/harfbuzz",
             archive_url="https://github.com/harfbuzz/harfbuzz/releases/download/{version}/harfbuzz-{version}.tar.xz",
-            hash="968536e9abd782f07f7954044c0c4020199fcdd39b41d221ec42d2a3be4a44df",
+            hash="e2ec49090744383cdbe7df808c1cedaafba06a97be8dc4211fe546ba585f12cb",
             dependencies=["meson", "cmake", "freetype", "cairo", "pkgconf", "glib"],
         )
 

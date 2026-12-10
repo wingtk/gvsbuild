@@ -25,13 +25,15 @@ from .utils.base_tool import Tool, tool_add
 @tool_add
 class ToolCargo(Tool):
     def __init__(self):
+        rustup_version = "1.29.3"
         Tool.__init__(
             self,
             "cargo",
-            version="1.99.1",
+            version="1.100.1",
             repository="https://github.com/rust-lang/rust",
-            archive_url="https://win.rustup.rs/x86_64",
-            archive_filename="rustup-init.exe",
+            archive_url=f"https://static.rust-lang.org/rustup/archive/{rustup_version}/x86_64-pc-windows-msvc/rustup-init.exe",
+            archive_filename=f"rustup-init-{rustup_version}.exe",
+            hash="38027d51d69a5d05493627a0634dbea52d6cd793c8f072d2373d3f4163eec7db",
             exe_name="cargo.exe",
         )
 
@@ -72,10 +74,10 @@ class ToolCmake(Tool):
         Tool.__init__(
             self,
             "cmake",
-            version="4.4.5",
+            version="4.5.1",
             repository="https://gitlab.kitware.com/cmake/cmake",
             archive_url="https://github.com/Kitware/CMake/releases/download/v{version}/cmake-{version}-windows-x86_64.zip",
-            hash="326c826486d46a23cf9d5a1c9ee3a567d427bdd02c4a34071937a2a675cff004",
+            hash="bfe6eadb245dc8213e0d3feea316b520cb2aae92f5667ffd76059ba6b05c430c",
             dir_part="cmake-{version}-windows-x86_64",
         )
 
@@ -222,10 +224,10 @@ class ToolGo(Tool):
         Tool.__init__(
             self,
             "go",
-            version="1.27.3",
+            version="1.27.4",
             repository="https://github.com/golang/go",
             archive_url="https://go.dev/dl/go{version}.windows-amd64.zip",
-            hash="f26081f438319757f8a1b46d7d0b2c5ec7583d4038e485e0aa725cfde7885fff",
+            hash="178ab98950ac69ab25069307dc6ade79f3816e414cce95b4da166a115cde1e7e",
             dir_part="go-{version}",
         )
 

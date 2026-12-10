@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "gvsbuild"
-version = "2026.10.0"
+version = "2026.12.0"
 description = "GTK stack for Windows"
 readme = "README.md"
 requires-python = "<4.0,>=3.11,!=3.13.4"
@@ -49,6 +49,12 @@ dev = [
     "tox >=4.1.2,<5.0.0",
     "pytest-mock >=3.10.0",
     "pytest-cov>=7.1.0",
+]
+
+[tool.uv]
+# Needed until we drop support for Python 3.11
+constraint-dependencies = [
+    "soupsieve>=4.0",
 ]
 
 [[tool.mypy.overrides]]
