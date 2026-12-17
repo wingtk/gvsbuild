@@ -27,10 +27,10 @@ class Libarchive(Tarball, CmakeProject):
         Project.__init__(
             self,
             "libarchive",
-            version="3.8.10",
+            version="3.8.11",
             repository="https://github.com/libarchive/libarchive",
             archive_url="https://libarchive.org/downloads/libarchive-{version}.tar.xz",
-            hash="56cad765459d5ee25a3b761f90c47d99379d28297fbfb72d908880d6b875fb96",
+            hash="a3dc0872b1b39da34dc18ef1b944f0f11ffd37425d70ae04be679279f1cf43d2",
             dependencies=[
                 "cmake",
                 "ninja",

@@ -24,11 +24,11 @@ class WinIconv(Tarball, CmakeProject):
         Project.__init__(
             self,
             "win-iconv",
-            version="0.0.10",
+            version="0.0.11",
             repository="https://github.com/win-iconv/win-iconv",
             archive_url="https://github.com/win-iconv/win-iconv/archive/v{version}.tar.gz",
             archive_filename="win-iconv-{version}.tar.gz",
-            hash="58493387c7c9c70d61e711ec2feec5db0a59d164556642d2b427dde4ef756bc1",
+            hash="d42528544c8eb29d5711288efd8bd8838ac512f8942e37871203237597b5cb6d",
             dependencies=[
                 "cmake",
                 "ninja",
