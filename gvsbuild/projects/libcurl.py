@@ -27,10 +27,10 @@ class Libcurl(Tarball, CmakeProject):
         Project.__init__(
             self,
             "libcurl",
-            version="8.23.0",
+            version="8.24.0",
             repository="https://github.com/curl/curl",
             archive_url="https://github.com/curl/curl/releases/download/curl-{major}_{minor}_{micro}/curl-{version}.tar.xz",
-            hash="8dadd7d2536a314f982ad05a651b713f426bf7d02cc2c76cffb9796f2218e6c5",
+            hash="fc2186817a3966cc99567da5d7284bcd5ed0538d654a634f666ebeeeebe4b174",
             dependencies=[
                 "perl",
                 "cmake",
