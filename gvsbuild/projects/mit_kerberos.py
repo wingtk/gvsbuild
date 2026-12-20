@@ -25,10 +25,10 @@ class Kerberos(Tarball, Project):
         Project.__init__(
             self,
             "mit-kerberos",
-            version="1.22.3",
+            version="1.22.5",
             repository="https://github.com/krb5/krb5",
             archive_url="https://github.com/krb5/krb5/archive/refs/tags/krb5-{version}-final.tar.gz",
-            hash="4b1d2f8317e17a5848c62a1af460e00cdd6e8ef0fe267f6e6d1a4bc73a0e416d",
+            hash="cf34b55403bbca867b0813f82c51d0a6f79358ada5462cb7850b51e9d62fd9e1",
             dependencies=[
                 "perl",
             ],
