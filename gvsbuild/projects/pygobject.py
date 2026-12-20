@@ -26,11 +26,11 @@ class PyGObject(Tarball, Meson):
         Project.__init__(
             self,
             "pygobject",
-            version="3.58.1",
+            version="3.58.2",
             lastversion_even=True,
             repository="https://gitlab.gnome.org/GNOME/pygobject",
             archive_url="https://download.gnome.org/sources/pygobject/{major}.{minor}/pygobject-{version}.tar.gz",
-            hash="4c80598ade17fbaa7798e01a25d0bf29ce109740786026a074c5c62bb3e79d23",
+            hash="8247a76cf09b259e604d2d57320aecd5f4e904c20ce85604030f8678e3ea49e9",
             dependencies=["pycairo", "gobject-introspection", "libffi"],
         )
 
