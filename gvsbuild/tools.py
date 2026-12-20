@@ -74,7 +74,7 @@ class ToolCmake(Tool):
         Tool.__init__(
             self,
             "cmake",
-            version="4.5.1",
+            version="4.5.2",
             repository="https://gitlab.kitware.com/cmake/cmake",
             archive_url="https://github.com/Kitware/CMake/releases/download/v{version}/cmake-{version}-windows-x86_64.zip",
             hash="146cb18047db605762c0ac1297fc52236d6d03ac0b866a40bbd680534d96d01d",
