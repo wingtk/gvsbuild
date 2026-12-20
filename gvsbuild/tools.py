@@ -77,7 +77,7 @@ class ToolCmake(Tool):
             version="4.5.1",
             repository="https://gitlab.kitware.com/cmake/cmake",
             archive_url="https://github.com/Kitware/CMake/releases/download/v{version}/cmake-{version}-windows-x86_64.zip",
-            hash="bfe6eadb245dc8213e0d3feea316b520cb2aae92f5667ffd76059ba6b05c430c",
+            hash="146cb18047db605762c0ac1297fc52236d6d03ac0b866a40bbd680534d96d01d",
             dir_part="cmake-{version}-windows-x86_64",
         )
 
