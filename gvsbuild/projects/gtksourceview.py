@@ -49,17 +49,14 @@ class GtkSourceView5(Tarball, Meson):
         Project.__init__(
             self,
             "gtksourceview5",
-            version="5.22.0",
+            version="5.22.1",
             lastversion_major=5,
             lastversion_even=True,
             repository="https://gitlab.gnome.org/GNOME/gtksourceview",
             archive_url="https://download.gnome.org/sources/gtksourceview/{major}.{minor}/gtksourceview-{version}.tar.xz",
-            hash="3ebce33c781e65590a450ecd3ffade480d8e3135b52ee996f1620d6c7dffbbff",
+            hash="b06b636c44e6bd6381ba7f9f737953492b1ef493ab2b18985426192001bcc2b3",
             dependencies=["meson", "ninja", "gtk4", "pkgconf", "libxml2"],
-            patches=[
-                # https://gitlab.gnome.org/GNOME/gtksourceview/-/work_items/426
-                "001-gtksourcemap-avoid-g-autoptr.patch",
-            ],
+            patches=[],
         )
         if Project.opts.enable_gi:
             self.add_dependency("gobject-introspection")
