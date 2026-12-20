@@ -25,11 +25,11 @@ class Libmicrohttpd(Tarball, Project):
         Project.__init__(
             self,
             "libmicrohttpd",
-            version="1.0.3",
+            version="1.0.11",
             lastversion_major=1,
             repository="https://www.gnu.org/software/libmicrohttpd/",
             archive_url="https://mirrors.ibiblio.org/gnu/libmicrohttpd/libmicrohttpd-{version}.tar.gz",
-            hash="7816b57aae199cf5c3645e8770e1be5f0a4dfafbcb24b3772173dc4ee634126a",
+            hash="f227a044b75688e449b58ddedf0582255cc562899ff69f173a8ef76439744b4e",
             patches=["001-remove-postsample-perf-retries.patch"],
         )
 
