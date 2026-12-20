@@ -24,11 +24,11 @@ class Libcbor(Tarball, CmakeProject):
         Project.__init__(
             self,
             "libcbor",
-            version="0.14.0",
+            version="0.15.2",
             repository="https://github.com/PJK/libcbor",
             archive_url="https://github.com/PJK/libcbor/archive/refs/tags/v{version}.tar.gz",
             archive_filename="libcbor-{version}.tar.gz",
-            hash="a8c1516e741562cf95aa4479c64916c3d4d2623e24fdc35e414e2320e7300aae",
+            hash="e11834e757f856d28a4a576611cf6fc3c8cdbcc8be0398900bebe700dbf17008",
             dependencies=["cmake", "ninja"],
         )
 
