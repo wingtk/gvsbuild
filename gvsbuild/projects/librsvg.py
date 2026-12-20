@@ -26,10 +26,10 @@ class Librsvg(Tarball, Meson):
         Project.__init__(
             self,
             "librsvg",
-            version="2.63.4",
+            version="2.63.5",
             repository="https://gitlab.gnome.org/GNOME/librsvg",
             archive_url="https://download.gnome.org/sources/librsvg/{major}.{minor}/librsvg-{version}.tar.xz",
-            hash="31f07d9350dad3f8964fd613c31309ac160fdef13dfac59df6fd082de78d6e8f",
+            hash="66c5f04477d5a7b12da2d14fc7d7f4773b43ad3db77746d97d5d4c53c9858b2d",
             dependencies=[
                 "cargo",
                 "cairo",
