@@ -65,7 +65,7 @@ class Libsoup3(Tarball, Meson):
             lastversion_even=True,
             repository="https://gitlab.gnome.org/GNOME/libsoup",
             archive_url="https://download.gnome.org/sources/libsoup/{major}.{minor}/libsoup-{version}.tar.xz",
-            hash="cf34b55403bbca867b0813f82c51d0a6f79358ada5462cb7850b51e9d62fd9e1",
+            hash="9e15633566bf262f052a7cd5b873538df83477b966ac5c7ca9705b2d0bad9570",
             dependencies=[
                 "libxml2",
                 "glib-networking",
