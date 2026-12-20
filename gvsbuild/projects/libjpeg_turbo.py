@@ -24,10 +24,10 @@ class LibjpegTurbo(Tarball, CmakeProject):
         Project.__init__(
             self,
             "libjpeg-turbo",
-            version="3.2.1",
+            version="3.2.2",
             repository="https://github.com/libjpeg-turbo/libjpeg-turbo",
             archive_url="https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/{version}/libjpeg-turbo-{version}.tar.gz",
-            hash="c27ad72a68da151177929aa969ae773a2da5ac2af9ce946079314fdac8cece7f",
+            hash="6d47c2b56790451c118a7a5d6a905c7a0f0ca51ba7adeaf5321f576d95ed385a",
             dependencies=[
                 "cmake",
                 "ninja",
