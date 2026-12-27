@@ -10,8 +10,8 @@ stack for Windows using Visual Studio. Currently, GTK 3 and GTK 4 are supported.
 If you want to only run GTK on Windows and not build it yourself, you can download
 a zip file from the [latest release](https://github.com/wingtk/gvsbuild/releases/latest) and unzip it to `C:\gtk`.
 
-It comes with GTK4, Cairo, PyGObject, Pycairo, GtkSourceView5, adwaita-icon-theme, and
-all of their dependencies.
+It comes with GTK4, Cairo, PyGObject, PyGObject-stubs, Pycairo, GtkSourceView5,
+adwaita-icon-theme, and all of their dependencies.
 
 Note these binaries are provided “AS IS”, WITHOUT WARRANTY OF ANY KIND.
 They just contain the output of our latest CI run. They are not tested, and we cannot
@@ -35,9 +35,19 @@ generated wheels with your [Python virtualenv](https://docs.python.org/3/tutoria
 in order to work around this [PyGObject bug](https://gitlab.gnome.org/GNOME/pygobject/-/issues/545):
 
 ```PowerShell
-pip install --force-reinstall (Resolve-Path C:\gtk\wheels\PyGObject*.whl)
+pip install --force-reinstall (Resolve-Path C:\gtk\wheels\PyGObject-*.whl)
 pip install --force-reinstall (Resolve-Path C:\gtk\wheels\pycairo*.whl)
 ```
+
+Optionally, install the [typing stubs](https://github.com/pygobject/pygobject-stubs)
+afterwards, to get code completion and type checking for PyGObject:
+
+```PowerShell
+pip install (Resolve-Path C:\gtk\wheels\pygobject_stubs*.whl)
+```
+
+Don't use `--force-reinstall` for the stubs, because pip would also replace the gvsbuild
+generated PyGObject wheel with the one from PyPI.
 
 ## Build GTK
 
@@ -314,6 +324,23 @@ Once that finishes, then you need to use the gvsbuild generated wheels with your
 pip install --force-reinstall (Resolve-Path C:\gtk-build\build\x64\release\pygobject\dist\PyGObject*.whl)
 pip install --force-reinstall (Resolve-Path C:\gtk-build\build\x64\release\pycairo\dist\pycairo*.whl)
 ```
+
+To also get typing stubs for PyGObject, add `pygobject-stubs` to the build command for
+GTK 4, or `pygobject-stubs-gtk3` for GTK 3:
+
+```PowerShell
+gvsbuild build --enable-gi --py-wheel gtk4 pygobject pygobject-stubs
+```
+
+Then install the stubs after the other wheels, without `--force-reinstall`:
+
+```PowerShell
+pip install (Resolve-Path C:\gtk-build\build\x64\release\pygobject-stubs\dist\pygobject_stubs*.whl)
+```
+
+For GTK 3, use the `pygobject-stubs-gtk3` directory instead. Both wheels contain the same
+Python package, so only one of them can be installed in a virtualenv. Run
+`pip uninstall pygobject-stubs` before switching to the other one.
 
 #### Use Icons with GTK
 
